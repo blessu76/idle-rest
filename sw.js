@@ -1,5 +1,7 @@
 // idle() service worker — installable PWA + offline fallback
-const CACHE = 'idle-v81';
+const CACHE = 'idle-v82';
+// 사이트 언어 폴더(12개). 오프라인 HTML 폴백이 요청 경로의 첫 세그먼트로 언어를 가린다.
+const LANGS = ['ar', 'de', 'en', 'es', 'fr', 'hi', 'id', 'ja', 'ko', 'pt', 'ru', 'zh'];
 const CORE = [
   '/', '/index.html',
   '/manifest.webmanifest',
@@ -22,6 +24,17 @@ self.addEventListener('activate', (e) => {
   );
 });
 
+// 오프라인 HTML 폴백 순서: 요청 자체 → 언어 홈 → 루트 index.html.
+// 언어 홈은 CORE 에 넣지 않는다(설치 용량). 방문한 언어 홈은 런타임 캐시(network-first)에 남는다.
+// 런타임 캐시 키는 요청 URL 그대로라 `/ko/` 와 `/ko/index.html` 을 둘 다 본다.
+function offlineFallback(req) {
+  const lang = new URL(req.url).pathname.split('/')[1];
+  const keys = [req];
+  if (LANGS.includes(lang)) keys.push(`/${lang}/index.html`, `/${lang}/`);
+  keys.push('/index.html');
+  return keys.reduce((p, k) => p.then((r) => r || caches.match(k)), Promise.resolve(undefined));
+}
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
@@ -40,7 +53,7 @@ self.addEventListener('fetch', (e) => {
           caches.open(CACHE).then((c) => c.put(req, copy));
         }
         return res;
-      }).catch(() => caches.match(req).then((r) => r || caches.match('/index.html')))
+      }).catch(() => offlineFallback(req))
     );
   } else {
     // 정적 자산: cache-first
