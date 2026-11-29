@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:54:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:51:00 +0900</lastBuildDate>
+    <item>
+      <title>열 곡의 가사지에서 따옴표 안에 든 말</title>
+      <link>https://idle.ipe.rest/journal/ko/quoted-words-in-ten-lyric-sheets/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/quoted-words-in-ten-lyric-sheets/</guid>
+      <pubDate>Sun, 29 Nov 2026 16:51:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1 영어 가사지에 따옴표로 묶인 말이 여덟 곳에 있습니다. 한국어 가사지에는 첫째 절과 둘째 절에만 네 곳이 있습니다.</description>
+    </item>
+    <item>
+      <title>Words Inside Quotation Marks in Ten Songs</title>
+      <link>https://idle.ipe.rest/journal/en/quoted-words-in-ten-lyric-sheets/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/quoted-words-in-ten-lyric-sheets/</guid>
+      <pubDate>Sun, 29 Nov 2026 16:51:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>The English sheets of dear(you); vol.1 mark eight phrases with quotation marks. The Korean sheets mark four, all in the first two verses.</description>
+    </item>
     <item>
       <title>영어 가사지에서 ‘here’가 가리키는 곳</title>
       <link>https://idle.ipe.rest/journal/ko/where-here-lands-in-ten-songs/</link>

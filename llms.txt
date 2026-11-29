@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [Words Inside Quotation Marks in Ten Songs](https://idle.ipe.rest/journal/en/quoted-words-in-ten-lyric-sheets/) — The English sheets of dear(you); vol.1 mark eight phrases with quotation marks. The Korean sheets mark four, all in the first two verses. (en, 2026-11-29)
 - [Where “Here” Lands in Ten Lyric Sheets](https://idle.ipe.rest/journal/en/where-here-lands-in-ten-songs/) — “Here” appears nine times in five English lyric sheets of dear(you); vol.1, pointing to a room, a point in the day or someone’s presence. (en, 2026-11-28)
 - [The Word Enough in Ten Songs](https://idle.ipe.rest/journal/en/enough-in-ten-songs/) — "Enough" appears 20 times in the English lyric sheets of dear(you); vol.1, in eight songs. 18 of the 20 sit in a Chorus, Pre-Chorus or Final Chorus, and one says "not enough". (en, 2026-11-27)
 - [It's or It Is in the English Lyrics](https://idle.ipe.rest/journal/en/it-is-or-its-in-the-english-lyrics/) — The English lyric sheets of dear(you); vol.1 hold 109 contractions in 21 forms, and "it's" alone is 33. "It is", "I am" and "do not" never appear written out. (en, 2026-11-26)
@@ -145,6 +146,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [열 곡의 가사지에서 따옴표 안에 든 말](https://idle.ipe.rest/journal/ko/quoted-words-in-ten-lyric-sheets/) — dear(you); vol.1 영어 가사지에 따옴표로 묶인 말이 여덟 곳에 있습니다. 한국어 가사지에는 첫째 절과 둘째 절에만 네 곳이 있습니다. (ko, 2026-11-29)
 - [영어 가사지에서 ‘here’가 가리키는 곳](https://idle.ipe.rest/journal/ko/where-here-lands-in-ten-songs/) — dear(you); vol.1 영어 가사지 다섯 곡에 ‘here’가 아홉 번 나옵니다. 곁에 있는 자리, 하루를 지나 도달한 지점, 함께 있는 사람을 따라 읽었습니다. (ko, 2026-11-28)
 - [열 곡 속의 「enough」](https://idle.ipe.rest/journal/ko/enough-in-ten-songs/) — "Enough"는 dear(you); vol.1 영어 가사지의 여덟 곡에 20번 나옵니다. 20번 중 18번이 Chorus, Pre-Chorus, Final Chorus에 있고, "not enough"는 한 번 나옵니다. (ko, 2026-11-27)
 - [영어 가사의 it's와 it is](https://idle.ipe.rest/journal/ko/it-is-or-its-in-the-english-lyrics/) — dear(you); vol.1 영어 가사지에는 줄임말이 21가지 109번 나오고, 그중 "it's"만 33번입니다. "it is", "I am", "do not"을 풀어 쓴 곳은 한 번도 없습니다. (ko, 2026-11-26)
