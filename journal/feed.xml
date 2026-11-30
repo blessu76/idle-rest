@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 16:51:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:51:00 +0900</lastBuildDate>
+    <item>
+      <title>열 곡의 가사지에서 ‘if’가 여는 문장</title>
+      <link>https://idle.ipe.rest/journal/ko/what-if-in-ten-lyric-sheets/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/what-if-in-ten-lyric-sheets/</guid>
+      <pubDate>Mon, 30 Nov 2026 14:51:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1의 영어 가사지에서 ‘if’는 다섯 곡에 아홉 번 나옵니다. 두 곡의 걱정과 09번 곡이 상상하는 내일을 따라갑니다.</description>
+    </item>
+    <item>
+      <title>What “If” Opens in Ten Lyric Sheets</title>
+      <link>https://idle.ipe.rest/journal/en/what-if-in-ten-lyric-sheets/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/what-if-in-ten-lyric-sheets/</guid>
+      <pubDate>Mon, 30 Nov 2026 14:51:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>“If” appears nine times in five English lyric sheets of dear(you); vol.1. The lines that follow hold two kinds of worry and a few ways of looking ahead.</description>
+    </item>
     <item>
       <title>열 곡의 가사지에서 따옴표 안에 든 말</title>
       <link>https://idle.ipe.rest/journal/ko/quoted-words-in-ten-lyric-sheets/</link>
