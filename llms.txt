@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [Four Scenes with Code in the Lyric Sheets](https://idle.ipe.rest/journal/en/where-code-appears-in-four-songs/) — Code appears in four scenes across both lyric versions of dear(you); vol.1, from work unfolding on the page to work left for another day. (en, 2026-12-03)
 - [What “If” Opens in Ten Lyric Sheets](https://idle.ipe.rest/journal/en/what-if-in-ten-lyric-sheets/) — “If” appears nine times in five English lyric sheets of dear(you); vol.1. The lines that follow hold two kinds of worry and a few ways of looking ahead. (en, 2026-11-30)
 - [Words Inside Quotation Marks in Ten Songs](https://idle.ipe.rest/journal/en/quoted-words-in-ten-lyric-sheets/) — The English sheets of dear(you); vol.1 mark eight phrases with quotation marks. The Korean sheets mark four, all in the first two verses. (en, 2026-11-29)
 - [Where “Here” Lands in Ten Lyric Sheets](https://idle.ipe.rest/journal/en/where-here-lands-in-ten-songs/) — “Here” appears nine times in five English lyric sheets of dear(you); vol.1, pointing to a room, a point in the day or someone’s presence. (en, 2026-11-28)
@@ -147,6 +148,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [가사지에서 코드가 등장하는 네 장면](https://idle.ipe.rest/journal/ko/where-code-appears-in-four-songs/) — dear(you); vol.1의 한영 가사지에서 ‘코드’가 나오는 네 장면을 펼칩니다. 생성되는 코드에서 잠시 남겨 둘 코드, 이미 끝낸 코드까지 이어집니다. (ko, 2026-12-03)
 - [열 곡의 가사지에서 ‘if’가 여는 문장](https://idle.ipe.rest/journal/ko/what-if-in-ten-lyric-sheets/) — dear(you); vol.1의 영어 가사지에서 ‘if’는 다섯 곡에 아홉 번 나옵니다. 두 곡의 걱정과 09번 곡이 상상하는 내일을 따라갑니다. (ko, 2026-11-30)
 - [열 곡의 가사지에서 따옴표 안에 든 말](https://idle.ipe.rest/journal/ko/quoted-words-in-ten-lyric-sheets/) — dear(you); vol.1 영어 가사지에 따옴표로 묶인 말이 여덟 곳에 있습니다. 한국어 가사지에는 첫째 절과 둘째 절에만 네 곳이 있습니다. (ko, 2026-11-29)
 - [영어 가사지에서 ‘here’가 가리키는 곳](https://idle.ipe.rest/journal/ko/where-here-lands-in-ten-songs/) — dear(you); vol.1 영어 가사지 다섯 곡에 ‘here’가 아홉 번 나옵니다. 곁에 있는 자리, 하루를 지나 도달한 지점, 함께 있는 사람을 따라 읽었습니다. (ko, 2026-11-28)

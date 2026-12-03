@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 14:51:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:17:00 +0900</lastBuildDate>
+    <item>
+      <title>가사지에서 코드가 등장하는 네 장면</title>
+      <link>https://idle.ipe.rest/journal/ko/where-code-appears-in-four-songs/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/where-code-appears-in-four-songs/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:17:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1의 한영 가사지에서 ‘코드’가 나오는 네 장면을 펼칩니다. 생성되는 코드에서 잠시 남겨 둘 코드, 이미 끝낸 코드까지 이어집니다.</description>
+    </item>
+    <item>
+      <title>Four Scenes with Code in the Lyric Sheets</title>
+      <link>https://idle.ipe.rest/journal/en/where-code-appears-in-four-songs/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/where-code-appears-in-four-songs/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:17:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>Code appears in four scenes across both lyric versions of dear(you); vol.1, from work unfolding on the page to work left for another day.</description>
+    </item>
     <item>
       <title>열 곡의 가사지에서 ‘if’가 여는 문장</title>
       <link>https://idle.ipe.rest/journal/ko/what-if-in-ten-lyric-sheets/</link>
