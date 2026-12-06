@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 15:35:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:25:00 +0900</lastBuildDate>
+    <item>
+      <title>idle()에서 노래의 언어 고르기</title>
+      <link>https://idle.ipe.rest/journal/ko/choosing-a-voice-on-idle/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/choosing-a-voice-on-idle/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:25:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>idle() 홈의 EN과 KR 버튼으로 같은 곡의 두 언어판을 여는 방법을 05번 곡으로 살펴봅니다.</description>
+    </item>
+    <item>
+      <title>Choosing a Voice on idle()</title>
+      <link>https://idle.ipe.rest/journal/en/choosing-a-voice-on-idle/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/choosing-a-voice-on-idle/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:25:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>Use the EN and KR controls on the idle() home page to open two performances of the same song.</description>
+    </item>
     <item>
       <title>설명란 시각 20개, 챕터 17개</title>
       <link>https://idle.ipe.rest/journal/ko/ten-letters-twenty-chapters/</link>
