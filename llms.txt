@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [Before the Last Whisper](https://idle.ipe.rest/journal/en/before-the-last-whisper/) — Read the last line before the whispered sign-off in ten pairs of lyric sheets, from an invitation to return to a good night. (en, 2026-12-07)
 - [Choosing a Voice on idle()](https://idle.ipe.rest/journal/en/choosing-a-voice-on-idle/) — Use the EN and KR controls on the idle() home page to open two performances of the same song. (en, 2026-12-06)
 - [20 Description Timestamps, 17 Chapters](https://idle.ipe.rest/journal/en/ten-letters-twenty-chapters/) — The bilingual full album has 20 timestamps in the YouTube description and 17 player chapters. Here's how to find the song and language you want. (en, 2026-12-05)
 - [Three Shapes for Ten Song Covers](https://idle.ipe.rest/journal/en/three-shapes-for-ten-song-covers/) — The ten songs of dear(you); vol.1 have square, wide and vertical covers. We compare the scenes that frame the same song titles. (en, 2026-12-04)
@@ -151,6 +152,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [마지막 속삭임 바로 앞에서](https://idle.ipe.rest/journal/ko/before-the-last-whisper/) — 열 곡 한영 가사지에서 공통 속삭임 바로 앞의 줄을 읽습니다. 다시 만날 약속에서 밤 인사까지 이어집니다. (ko, 2026-12-07)
 - [idle()에서 노래의 언어 고르기](https://idle.ipe.rest/journal/ko/choosing-a-voice-on-idle/) — idle() 홈의 EN과 KR 버튼으로 같은 곡의 두 언어판을 여는 방법을 05번 곡으로 살펴봅니다. (ko, 2026-12-06)
 - [설명란 시각 20개, 챕터 17개](https://idle.ipe.rest/journal/ko/ten-letters-twenty-chapters/) — 한영 풀 앨범의 설명란에는 시작 시각이 20개, 플레이어에는 챕터가 17개 있습니다. 두 목록에서 원하는 곡과 언어판을 찾는 법을 살펴봅니다. (ko, 2026-12-05)
 - [열 곡의 커버를 담은 세 가지 화면](https://idle.ipe.rest/journal/ko/three-shapes-for-ten-song-covers/) — dear(you); vol.1 열 곡의 정사각형, 가로, 세로 커버 파일을 비교합니다. 같은 곡의 이름을 두고 화면마다 어떤 풍경이 펼쳐지는지 봅니다. (ko, 2026-12-04)
