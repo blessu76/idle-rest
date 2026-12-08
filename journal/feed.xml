@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 16:22:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:57:00 +0900</lastBuildDate>
+    <item>
+      <title>일을 시작하기 전, 빌드를 기다리는 밤</title>
+      <link>https://idle.ipe.rest/journal/ko/morning-and-a-build-still-running/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/morning-and-a-build-still-running/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:57:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>idle()의 두 싱글을 소개하는 홈과 영상 문구에서 일을 시작하기 전과 늦게 남은 밤을 읽습니다.</description>
+    </item>
+    <item>
+      <title>Before Work, While the Build Runs</title>
+      <link>https://idle.ipe.rest/journal/en/morning-and-a-build-still-running/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/morning-and-a-build-still-running/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:57:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>The two idle() singles are introduced with a quiet moment before work and a late night spent waiting for a build.</description>
+    </item>
     <item>
       <title>마지막 속삭임 바로 앞에서</title>
       <link>https://idle.ipe.rest/journal/ko/before-the-last-whisper/</link>

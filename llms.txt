@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [Before Work, While the Build Runs](https://idle.ipe.rest/journal/en/morning-and-a-build-still-running/) — The two idle() singles are introduced with a quiet moment before work and a late night spent waiting for a build. (en, 2026-12-08)
 - [Before the Last Whisper](https://idle.ipe.rest/journal/en/before-the-last-whisper/) — Read the last line before the whispered sign-off in ten pairs of lyric sheets, from an invitation to return to a good night. (en, 2026-12-07)
 - [Choosing a Voice on idle()](https://idle.ipe.rest/journal/en/choosing-a-voice-on-idle/) — Use the EN and KR controls on the idle() home page to open two performances of the same song. (en, 2026-12-06)
 - [20 Description Timestamps, 17 Chapters](https://idle.ipe.rest/journal/en/ten-letters-twenty-chapters/) — The bilingual full album has 20 timestamps in the YouTube description and 17 player chapters. Here's how to find the song and language you want. (en, 2026-12-05)
@@ -152,6 +153,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [일을 시작하기 전, 빌드를 기다리는 밤](https://idle.ipe.rest/journal/ko/morning-and-a-build-still-running/) — idle()의 두 싱글을 소개하는 홈과 영상 문구에서 일을 시작하기 전과 늦게 남은 밤을 읽습니다. (ko, 2026-12-08)
 - [마지막 속삭임 바로 앞에서](https://idle.ipe.rest/journal/ko/before-the-last-whisper/) — 열 곡 한영 가사지에서 공통 속삭임 바로 앞의 줄을 읽습니다. 다시 만날 약속에서 밤 인사까지 이어집니다. (ko, 2026-12-07)
 - [idle()에서 노래의 언어 고르기](https://idle.ipe.rest/journal/ko/choosing-a-voice-on-idle/) — idle() 홈의 EN과 KR 버튼으로 같은 곡의 두 언어판을 여는 방법을 05번 곡으로 살펴봅니다. (ko, 2026-12-06)
 - [설명란 시각 20개, 챕터 17개](https://idle.ipe.rest/journal/ko/ten-letters-twenty-chapters/) — 한영 풀 앨범의 설명란에는 시작 시각이 20개, 플레이어에는 챕터가 17개 있습니다. 두 목록에서 원하는 곡과 언어판을 찾는 법을 살펴봅니다. (ko, 2026-12-05)
