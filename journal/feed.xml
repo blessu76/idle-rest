@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:57:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:08:00 +0900</lastBuildDate>
+    <item>
+      <title>RSS로 idle() 저널 따라 읽기</title>
+      <link>https://idle.ipe.rest/journal/ko/following-the-idle-journal-by-rss/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/following-the-idle-journal-by-rss/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:08:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>하나의 RSS 피드에서 한국어와 영어 글을 찾고 원하는 언어의 본문을 여는 방법입니다.</description>
+    </item>
+    <item>
+      <title>Following the idle() Journal by RSS</title>
+      <link>https://idle.ipe.rest/journal/en/following-the-idle-journal-by-rss/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/following-the-idle-journal-by-rss/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:08:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>One RSS feed carries the Korean and English journal entries. The article paths help you choose which version to read.</description>
+    </item>
     <item>
       <title>일을 시작하기 전, 빌드를 기다리는 밤</title>
       <link>https://idle.ipe.rest/journal/ko/morning-and-a-build-still-running/</link>
