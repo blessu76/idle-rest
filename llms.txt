@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [How the Last Chorus Opens](https://idle.ipe.rest/journal/en/how-the-last-chorus-opens/) — Six songs open the Chorus and Final Chorus with the same line or lines in both lyric versions. Here is what changes next. (en, 2026-12-10)
 - [Following the idle() Journal by RSS](https://idle.ipe.rest/journal/en/following-the-idle-journal-by-rss/) — One RSS feed carries the Korean and English journal entries. The article paths help you choose which version to read. (en, 2026-12-09)
 - [Before Work, While the Build Runs](https://idle.ipe.rest/journal/en/morning-and-a-build-still-running/) — The two idle() singles are introduced with a quiet moment before work and a late night spent waiting for a build. (en, 2026-12-08)
 - [Before the Last Whisper](https://idle.ipe.rest/journal/en/before-the-last-whisper/) — Read the last line before the whispered sign-off in ten pairs of lyric sheets, from an invitation to return to a good night. (en, 2026-12-07)
@@ -154,6 +155,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [마지막 후렴은 어디서 다시 시작할까](https://idle.ipe.rest/journal/ko/how-the-last-chorus-opens/) — 여섯 곡은 한영 모두 두 후렴을 같은 줄로 시작합니다. 그 다음에 달라지는 말을 살펴봅니다. (ko, 2026-12-10)
 - [RSS로 idle() 저널 따라 읽기](https://idle.ipe.rest/journal/ko/following-the-idle-journal-by-rss/) — 하나의 RSS 피드에서 한국어와 영어 글을 찾고 원하는 언어의 본문을 여는 방법입니다. (ko, 2026-12-09)
 - [일을 시작하기 전, 빌드를 기다리는 밤](https://idle.ipe.rest/journal/ko/morning-and-a-build-still-running/) — idle()의 두 싱글을 소개하는 홈과 영상 문구에서 일을 시작하기 전과 늦게 남은 밤을 읽습니다. (ko, 2026-12-08)
 - [마지막 속삭임 바로 앞에서](https://idle.ipe.rest/journal/ko/before-the-last-whisper/) — 열 곡 한영 가사지에서 공통 속삭임 바로 앞의 줄을 읽습니다. 다시 만날 약속에서 밤 인사까지 이어집니다. (ko, 2026-12-07)
