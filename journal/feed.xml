@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 12:26:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:18:00 +0900</lastBuildDate>
+    <item>
+      <title>회의실을 나온 두 사람</title>
+      <link>https://idle.ipe.rest/journal/ko/after-the-meeting-room/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/after-the-meeting-room/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:18:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1의 02번과 06번은 회의실을 나온 뒤의 장면을 담습니다. 귀갓길에 남은 말과 자기 자리에서 발견한 도움을 읽습니다.</description>
+    </item>
+    <item>
+      <title>After the Meeting Room</title>
+      <link>https://idle.ipe.rest/journal/en/after-the-meeting-room/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/after-the-meeting-room/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:18:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>Tracks 02 and 06 leave a meeting room behind. One follows words that linger on the way home, and one returns to a desk where small acts of help come into view.</description>
+    </item>
     <item>
       <title>친절을 알아차리는 두 가지 순간</title>
       <link>https://idle.ipe.rest/journal/ko/two-ways-to-notice-kindness/</link>
