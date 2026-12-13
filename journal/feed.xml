@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:18:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:23:00 +0900</lastBuildDate>
+    <item>
+      <title>비와 햇살과 꽃이 오는 시간</title>
+      <link>https://idle.ipe.rest/journal/ko/rain-sunlight-and-a-flower/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/rain-sunlight-and-a-flower/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:23:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1의 09번 가사지에서 계절의 시간과 창문을 여는 몸짓을 읽습니다.</description>
+    </item>
+    <item>
+      <title>Rain, Sunlight and a Flower</title>
+      <link>https://idle.ipe.rest/journal/en/rain-sunlight-and-a-flower/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/rain-sunlight-and-a-flower/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:23:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>Track 09 of dear(you); vol.1 lets the seasons take their time and pictures hope as a heart opening a window.</description>
+    </item>
     <item>
       <title>회의실을 나온 두 사람</title>
       <link>https://idle.ipe.rest/journal/ko/after-the-meeting-room/</link>
