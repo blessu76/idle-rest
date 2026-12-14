@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:23:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:14:00 +0900</lastBuildDate>
+    <item>
+      <title>제작 사양에 적힌 세 가지 배경</title>
+      <link>https://idle.ipe.rest/journal/ko/three-places-in-the-sound-notes/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/three-places-in-the-sound-notes/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:14:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1의 05·07·10번 제작 사양에 적힌 벽난로, 방, 밤을 가사지에 그려진 장면과 나란히 읽습니다.</description>
+    </item>
+    <item>
+      <title>Three Backgrounds in the Sound Notes</title>
+      <link>https://idle.ipe.rest/journal/en/three-places-in-the-sound-notes/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/three-places-in-the-sound-notes/</guid>
+      <pubDate>Mon, 14 Dec 2026 16:14:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>A fireplace, a room and the night appear in three sound briefs for dear(you); vol.1. The lyric sheets give each one a nearby detail.</description>
+    </item>
     <item>
       <title>비와 햇살과 꽃이 오는 시간</title>
       <link>https://idle.ipe.rest/journal/ko/rain-sunlight-and-a-flower/</link>
