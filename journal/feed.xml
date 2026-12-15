@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 16:14:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:40:00 +0900</lastBuildDate>
+    <item>
+      <title>한 잔의 커피를 담은 두 표지</title>
+      <link>https://idle.ipe.rest/journal/ko/the-coffee-cup-on-two-covers/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/the-coffee-cup-on-two-covers/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:40:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>idle() 홈의 두 정사각형 앨범 표지를 나란히 봅니다. 같은 컵 위에 놓인 글과 곡 목록 곁에 놓인 사진을 살펴봅니다.</description>
+    </item>
+    <item>
+      <title>The Coffee Cup on Two Album Covers</title>
+      <link>https://idle.ipe.rest/journal/en/the-coffee-cup-on-two-covers/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/the-coffee-cup-on-two-covers/</guid>
+      <pubDate>Tue, 15 Dec 2026 17:40:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>Two square covers on the idle() home page show the same cup. Follow the lettering on the first and the photograph in the album section.</description>
+    </item>
     <item>
       <title>제작 사양에 적힌 세 가지 배경</title>
       <link>https://idle.ipe.rest/journal/ko/three-places-in-the-sound-notes/</link>

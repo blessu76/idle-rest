@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [The Coffee Cup on Two Album Covers](https://idle.ipe.rest/journal/en/the-coffee-cup-on-two-covers/) — Two square covers on the idle() home page show the same cup. Follow the lettering on the first and the photograph in the album section. (en, 2026-12-15)
 - [Three Backgrounds in the Sound Notes](https://idle.ipe.rest/journal/en/three-places-in-the-sound-notes/) — A fireplace, a room and the night appear in three sound briefs for dear(you); vol.1. The lyric sheets give each one a nearby detail. (en, 2026-12-14)
 - [Rain, Sunlight and a Flower](https://idle.ipe.rest/journal/en/rain-sunlight-and-a-flower/) — Track 09 of dear(you); vol.1 lets the seasons take their time and pictures hope as a heart opening a window. (en, 2026-12-13)
 - [After the Meeting Room](https://idle.ipe.rest/journal/en/after-the-meeting-room/) — Tracks 02 and 06 leave a meeting room behind. One follows words that linger on the way home, and one returns to a desk where small acts of help come into view. (en, 2026-12-12)
@@ -159,6 +160,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [한 잔의 커피를 담은 두 표지](https://idle.ipe.rest/journal/ko/the-coffee-cup-on-two-covers/) — idle() 홈의 두 정사각형 앨범 표지를 나란히 봅니다. 같은 컵 위에 놓인 글과 곡 목록 곁에 놓인 사진을 살펴봅니다. (ko, 2026-12-15)
 - [제작 사양에 적힌 세 가지 배경](https://idle.ipe.rest/journal/ko/three-places-in-the-sound-notes/) — dear(you); vol.1의 05·07·10번 제작 사양에 적힌 벽난로, 방, 밤을 가사지에 그려진 장면과 나란히 읽습니다. (ko, 2026-12-14)
 - [비와 햇살과 꽃이 오는 시간](https://idle.ipe.rest/journal/ko/rain-sunlight-and-a-flower/) — dear(you); vol.1의 09번 가사지에서 계절의 시간과 창문을 여는 몸짓을 읽습니다. (ko, 2026-12-13)
 - [회의실을 나온 두 사람](https://idle.ipe.rest/journal/ko/after-the-meeting-room/) — dear(you); vol.1의 02번과 06번은 회의실을 나온 뒤의 장면을 담습니다. 귀갓길에 남은 말과 자기 자리에서 발견한 도움을 읽습니다. (ko, 2026-12-12)
