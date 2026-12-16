@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:46:00 +0900</lastBuildDate>
+    <item>
+      <title>가사지에서 누가 기다릴까</title>
+      <link>https://idle.ipe.rest/journal/ko/who-does-the-waiting/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/who-does-the-waiting/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:46:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1의 두 곡에서 이야기를 들어 주는 사람과 잠시 미뤄 둘 수 있는 일이 기다림의 주체가 됩니다.</description>
+    </item>
+    <item>
+      <title>Who Does the Waiting in Two Songs?</title>
+      <link>https://idle.ipe.rest/journal/en/who-does-the-waiting/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/who-does-the-waiting/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:46:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>In two songs from dear(you); vol.1, a person waits for a conversation, and unfinished work makes room for a pause.</description>
+    </item>
     <item>
       <title>한 잔의 커피를 담은 두 표지</title>
       <link>https://idle.ipe.rest/journal/ko/the-coffee-cup-on-two-covers/</link>
