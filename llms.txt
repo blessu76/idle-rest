@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [How the Mix Notes Describe Reverb](https://idle.ipe.rest/journal/en/how-the-mix-notes-describe-reverb/) — The mix notes ask for long, soft reverb in tracks 05 and 09, and for long reverb and very soft dynamics in track 10. (en, 2026-12-17)
 - [Who Does the Waiting in Two Songs?](https://idle.ipe.rest/journal/en/who-does-the-waiting/) — In two songs from dear(you); vol.1, a person waits for a conversation, and unfinished work makes room for a pause. (en, 2026-12-16)
 - [The Coffee Cup on Two Album Covers](https://idle.ipe.rest/journal/en/the-coffee-cup-on-two-covers/) — Two square covers on the idle() home page show the same cup. Follow the lettering on the first and the photograph in the album section. (en, 2026-12-15)
 - [Three Backgrounds in the Sound Notes](https://idle.ipe.rest/journal/en/three-places-in-the-sound-notes/) — A fireplace, a room and the night appear in three sound briefs for dear(you); vol.1. The lyric sheets give each one a nearby detail. (en, 2026-12-14)
@@ -161,6 +162,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [제작 사양은 잔향을 어떻게 적을까](https://idle.ipe.rest/journal/ko/how-the-mix-notes-describe-reverb/) — 05·09번 믹스 사양에는 길고 부드러운 잔향이, 10번에는 긴 잔향과 아주 부드러운 다이내믹스가 적혀 있습니다. (ko, 2026-12-17)
 - [가사지에서 누가 기다릴까](https://idle.ipe.rest/journal/ko/who-does-the-waiting/) — dear(you); vol.1의 두 곡에서 이야기를 들어 주는 사람과 잠시 미뤄 둘 수 있는 일이 기다림의 주체가 됩니다. (ko, 2026-12-16)
 - [한 잔의 커피를 담은 두 표지](https://idle.ipe.rest/journal/ko/the-coffee-cup-on-two-covers/) — idle() 홈의 두 정사각형 앨범 표지를 나란히 봅니다. 같은 컵 위에 놓인 글과 곡 목록 곁에 놓인 사진을 살펴봅니다. (ko, 2026-12-15)
 - [제작 사양에 적힌 세 가지 배경](https://idle.ipe.rest/journal/ko/three-places-in-the-sound-notes/) — dear(you); vol.1의 05·07·10번 제작 사양에 적힌 벽난로, 방, 밤을 가사지에 그려진 장면과 나란히 읽습니다. (ko, 2026-12-14)

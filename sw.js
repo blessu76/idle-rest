@@ -1,5 +1,5 @@
 // idle() service worker — installable PWA + offline fallback
-const CACHE = 'idle-v107';
+const CACHE = 'idle-v108';
 const CORE = [
   '/', '/index.html',
   '/manifest.webmanifest',

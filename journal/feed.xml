@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 16:46:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:46:00 +0900</lastBuildDate>
+    <item>
+      <title>제작 사양은 잔향을 어떻게 적을까</title>
+      <link>https://idle.ipe.rest/journal/ko/how-the-mix-notes-describe-reverb/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/how-the-mix-notes-describe-reverb/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:46:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>05·09번 믹스 사양에는 길고 부드러운 잔향이, 10번에는 긴 잔향과 아주 부드러운 다이내믹스가 적혀 있습니다.</description>
+    </item>
+    <item>
+      <title>How the Mix Notes Describe Reverb</title>
+      <link>https://idle.ipe.rest/journal/en/how-the-mix-notes-describe-reverb/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/how-the-mix-notes-describe-reverb/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:46:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>The mix notes ask for long, soft reverb in tracks 05 and 09, and for long reverb and very soft dynamics in track 10.</description>
+    </item>
     <item>
       <title>가사지에서 누가 기다릴까</title>
       <link>https://idle.ipe.rest/journal/ko/who-does-the-waiting/</link>
