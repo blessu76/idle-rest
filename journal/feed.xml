@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:46:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:37:00 +0900</lastBuildDate>
+    <item>
+      <title>저널 한 편을 다 읽은 다음</title>
+      <link>https://idle.ipe.rest/journal/ko/where-to-go-after-an-idle-journal-post/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/where-to-go-after-an-idle-journal-post/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:37:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>idle() 저널 글 하단에서 발행 순서대로 이동하거나, 날짜가 붙은 다른 글을 고르거나, 글 목록으로 돌아가는 방법입니다.</description>
+    </item>
+    <item>
+      <title>Where to Go After an idle() Journal Post</title>
+      <link>https://idle.ipe.rest/journal/en/where-to-go-after-an-idle-journal-post/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/where-to-go-after-an-idle-journal-post/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:37:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>Find neighboring posts when available, browse more dated entries, or return to the idle() journal index.</description>
+    </item>
     <item>
       <title>제작 사양은 잔향을 어떻게 적을까</title>
       <link>https://idle.ipe.rest/journal/ko/how-the-mix-notes-describe-reverb/</link>
