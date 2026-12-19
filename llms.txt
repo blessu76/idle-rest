@@ -91,6 +91,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — English (en) · originals · Index: https://idle.ipe.rest/journal/en/
 
+- [Three Places to Take a Breath](https://idle.ipe.rest/journal/en/three-places-to-take-a-breath/) — Three lyric sheets place a breath after permission to pause, in a chorus about tomorrow, and in a bridge about letting today go. (en, 2026-12-19)
 - [Where to Go After an idle() Journal Post](https://idle.ipe.rest/journal/en/where-to-go-after-an-idle-journal-post/) — Find neighboring posts when available, browse more dated entries, or return to the idle() journal index. (en, 2026-12-18)
 - [How the Mix Notes Describe Reverb](https://idle.ipe.rest/journal/en/how-the-mix-notes-describe-reverb/) — The mix notes ask for long, soft reverb in tracks 05 and 09, and for long reverb and very soft dynamics in track 10. (en, 2026-12-17)
 - [Who Does the Waiting in Two Songs?](https://idle.ipe.rest/journal/en/who-does-the-waiting/) — In two songs from dear(you); vol.1, a person waits for a conversation, and unfinished work makes room for a pause. (en, 2026-12-16)
@@ -163,6 +164,7 @@ Notes from idle(), the music of ipe(): behind the music, and other quiet updates
 
 ### Journal — 한국어 (ko) · originals · Index: https://idle.ipe.rest/journal/ko/
 
+- [세 곡에서 숨을 고르는 자리](https://idle.ipe.rest/journal/ko/three-places-to-take-a-breath/) — dear(you); vol.1의 01·09·10번 가사지에서 숨을 고르는 말이 두 후렴과 한 브리지에 놓입니다. (ko, 2026-12-19)
 - [저널 한 편을 다 읽은 다음](https://idle.ipe.rest/journal/ko/where-to-go-after-an-idle-journal-post/) — idle() 저널 글 하단에서 발행 순서대로 이동하거나, 날짜가 붙은 다른 글을 고르거나, 글 목록으로 돌아가는 방법입니다. (ko, 2026-12-18)
 - [제작 사양은 잔향을 어떻게 적을까](https://idle.ipe.rest/journal/ko/how-the-mix-notes-describe-reverb/) — 05·09번 믹스 사양에는 길고 부드러운 잔향이, 10번에는 긴 잔향과 아주 부드러운 다이내믹스가 적혀 있습니다. (ko, 2026-12-17)
 - [가사지에서 누가 기다릴까](https://idle.ipe.rest/journal/ko/who-does-the-waiting/) — dear(you); vol.1의 두 곡에서 이야기를 들어 주는 사람과 잠시 미뤄 둘 수 있는 일이 기다림의 주체가 됩니다. (ko, 2026-12-16)

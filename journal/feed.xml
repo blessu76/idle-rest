@@ -6,7 +6,23 @@
     <atom:link href="https://idle.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes from idle(), the music of ipe(): behind the music, and other quiet updates.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:37:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:18:00 +0900</lastBuildDate>
+    <item>
+      <title>세 곡에서 숨을 고르는 자리</title>
+      <link>https://idle.ipe.rest/journal/ko/three-places-to-take-a-breath/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/ko/three-places-to-take-a-breath/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:18:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>dear(you); vol.1의 01·09·10번 가사지에서 숨을 고르는 말이 두 후렴과 한 브리지에 놓입니다.</description>
+    </item>
+    <item>
+      <title>Three Places to Take a Breath</title>
+      <link>https://idle.ipe.rest/journal/en/three-places-to-take-a-breath/</link>
+      <guid isPermaLink="true">https://idle.ipe.rest/journal/en/three-places-to-take-a-breath/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:18:00 +0900</pubDate>
+      <category>behind-the-music</category>
+      <description>Three lyric sheets place a breath after permission to pause, in a chorus about tomorrow, and in a bridge about letting today go.</description>
+    </item>
     <item>
       <title>저널 한 편을 다 읽은 다음</title>
       <link>https://idle.ipe.rest/journal/ko/where-to-go-after-an-idle-journal-post/</link>
